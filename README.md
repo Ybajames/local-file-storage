@@ -46,4 +46,4 @@ Files disappear when the local server stops. Uploading under an existing name re
 
 The driver starts its own server on a free local port. The optional command-line client is `cloud_client.py`.
 
-Based on the professor-provided *Building a Cloud Storage Client and Server in Python* sample. This version adds the browser interface and corrects server-side URL decoding of filenames.
+
