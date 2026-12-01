@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local File Storage</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/files.css">
+  <script src="/files.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div class="accent"></div>
+      <h1>Local File Storage</h1>
+      <p>Manage files on your local server. Files are cleared when the server stops.</p>
+    </header>
+    <section aria-labelledby="files-heading">
+      <header class="toolbar">
+        <div>
+          <h2 id="files-heading">Files</h2>
+          <span id="file-count"></span>
+        </div>
+        <div class="tools">
+          <button type="button" id="refresh">Refresh</button>
+          <button type="button" class="primary" id="pick">Upload file</button>
+          <input type="file" id="file" aria-label="Choose a file to upload" hidden>
+        </div>
+      </header>
+      <div class="table-wrap">
+        <table id="file-table" hidden>
+          <thead><tr><th scope="col">Name</th><th scope="col">Size</th><th scope="col">Actions</th></tr></thead>
+          <tbody id="files"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty" hidden>No files yet. Upload a file to get started.</p>
+      <p id="status" role="status" aria-live="polite">Loading files…</p>
+    </section>
+  </main>
+</body>
+</html>

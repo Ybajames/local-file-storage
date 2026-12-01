@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #142c28;
+  background: #f5f3eb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1040px; margin: auto; padding: 68px 36px; }
+.intro { margin-bottom: 44px; }
+.accent { background: #285d46; width: 50px; height: 4px; margin-bottom: 20px; }
+h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); letter-spacing: -.055em; margin: 0 0 10px; }
+h2 { font-size: 1.35rem; margin: 0; }
+.intro p, #file-count { color: #48625a; margin: 0; }
+section { background: #fdfcf7; border: 1px solid #c9d6c9; border-radius: 16px; overflow: hidden; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 24px; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; }
+button {
+  font: inherit; font-size: .9rem; font-weight: 650; cursor: pointer;
+  color: #184e39; background: #fff; border: 1px solid #bdcdbf;
+  border-radius: 8px; padding: 8px 12px;
+}
+button:hover:not(:disabled) { background: #edf3e9; }
+button:focus-visible { outline: 3px solid #285d46; outline-offset: 3px; }
+.primary { background: #24563f; color: #fff; border-color: #24563f; }
+.primary:hover:not(:disabled) { background: #173f2d; }
+.danger { color: #94392b; }
+button:disabled { cursor: wait; opacity: .55; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th { background: #e9eee4; font-size: .85rem; }
+th, td { padding: 11px 24px; }
+td { border-bottom: 1px solid #e1e8de; }
+td:first-child { width: 100%; overflow-wrap: anywhere; min-width: 125px; }
+td:nth-child(2) { white-space: nowrap; color: #48625a; }
+.actions { display: flex; gap: 8px; }
+.empty { padding: 23px 24px; color: #48625a; border-top: 1px solid #dbe4d8; margin: 0; }
+#status { color: #285d46; min-height: 1.2em; margin: 0; padding: 14px 24px; font-size: .9rem; overflow-wrap: anywhere; }
+#status.error { color: #94392b; }
+@media (max-width: 560px) {
+  main { padding: 35px 16px; }
+  .toolbar, th, td { padding-left: 12px; padding-right: 12px; }
+  .actions { flex-wrap: wrap; }
+}
